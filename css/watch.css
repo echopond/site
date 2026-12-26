@@ -533,3 +533,13 @@ body {
 @media (min-width: 768px) {
   .watch-main { --gutter: 2rem; }
 }
+
+/* The film's own page: the band starts under the fixed header, and the player is near the top */
+.watch-main--film { margin-top: 0; padding-top: 7.5rem; border-top: 0; }
+.watch-main--film h1 {
+  font-family: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}

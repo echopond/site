@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://echopond.org/</loc><lastmod>2026-09-29</lastmod>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://echopond.org/</loc><lastmod>2026-11-28</lastmod>
     <image:image><image:loc>https://echopond.org/media/home/boulders-2000.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/home/circular-opening-2000.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/home/breezeway-2000.jpg</image:loc></image:image>
@@ -15,7 +15,7 @@
     <image:image><image:loc>https://echopond.org/media/home/meadow-susan-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/home/meadow-mushroom-1200.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://echopond.org/build/</loc><lastmod>2026-09-29</lastmod>
+  <url><loc>https://echopond.org/build/</loc><lastmod>2026-11-28</lastmod>
     <image:image><image:loc>https://echopond.org/media/build/drawing-detail-wall.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/build/site-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/build/site-03.jpg</image:loc></image:image>
@@ -69,7 +69,7 @@
     <image:image><image:loc>https://echopond.org/media/build/systems-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/build/landscape-01.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://echopond.org/watch/</loc><lastmod>2026-11-27</lastmod>
+  <url><loc>https://echopond.org/watch/</loc><lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://echopond.org/media/watch/gable-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/watch/gable-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/watch/gable-03.jpg</image:loc></image:image>
@@ -107,5 +107,15 @@
     <image:image><image:loc>https://echopond.org/media/watch/historic-road.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/watch/historic-grove.jpg</image:loc></image:image>
     <image:image><image:loc>https://echopond.org/media/watch/historic-lake.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://echopond.org/watch/start-to-finish/</loc><lastmod>2026-12-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://echopond.org/media/watch/yt-start-to-finish.jpg</video:thumbnail_loc>
+      <video:title>Complete Build of a Modern Nordic Cabin Home (No Talking)</video:title>
+      <video:description>From raw land to a fully furnished home. No talking. No narration. Just the raw sounds of construction and the craftsmanship behind every stage of the build.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Er6PTmUzUZE</video:player_loc>
+      <video:duration>2630</video:duration>
+      <video:publication_date>2026-11-25T05:09:10-08:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
